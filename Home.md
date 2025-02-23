@@ -10,4 +10,4 @@ This wiki is about the "thing" - the RHIS. We will tangentially discuss the "pro
 
 All of the code here was built using the [NUCLabv3 infrastructure](https://github.com/parmstro/NUCLabv3) as a starting point.
 
-![InitialConditions](https://github.com/parmstro/rhis-builder-provisioner/wiki/images/InitialConditions.png)
+[[/images/InitialConditions.png|InitialConditionsImage]]
