@@ -9,3 +9,5 @@ This wiki is about the "thing" - the RHIS. We will tangentially discuss the "pro
 ## The environment in which this was built. 
 
 All of the code here was built using the [NUCLabv3 infrastructure](https://github.com/parmstro/NUCLabv3) as a starting point.
+
+![InitialConditions](images/InitialConditions.png)
