@@ -6,6 +6,8 @@ To understand how to use these repositories it is important to understand how th
 
 This wiki is about the "thing" - the RHIS. We will tangentially discuss the "process", however, that is really dependent on your organization and how you consume the repositories.
 
+***
+
 ## The environment in which this was built. 
 
 All of the code here was built using the [NUCLabv3 infrastructure](https://github.com/parmstro/NUCLabv3) as a starting point.
