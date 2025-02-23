@@ -22,5 +22,6 @@ We will abstract the hypervisor environment down to a single representation to s
 <img src="images/ComputeResource1.png">
 Figure2: Identifying the first compute resource components.
 
+***
 
-**Next: [Overview](1.-rhis‐builder‐provisioner-Overview)
+**Next: [Overview](1.-rhis‐builder‐provisioner-Overview)**
