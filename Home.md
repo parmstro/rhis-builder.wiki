@@ -11,4 +11,11 @@ This wiki is about the "thing" - the RHIS. We will tangentially discuss the "pro
 All of the code here was built using the [NUCLabv3 infrastructure](https://github.com/parmstro/NUCLabv3) as a starting point.
 
 <img src="images/InitialConditions.png">
+Figure1: This represents the initial lab configuration under which the model was created and tested.
 
+***
+
+We will abstract the hypervisor environment down to a single representation to simplify the view. This will become the first compute resource within our Satellite configuration. We will use this for deploying virtual machine infrastructure like container hosts (tang quadlets, subscription iscovery, etc..), grafana server and other underlying services within our infrastructure. For the time being lets focus on the provisioner and the bootstrap environment. See Figure 2 below.
+
+<img src="images/ComputeResource1.png">
+Figure2: Identifying the first compute resource components.
