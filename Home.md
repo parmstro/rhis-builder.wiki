@@ -11,6 +11,10 @@ To understand how to use these repositories it is important to understand how th
 
 This wiki is about the "thing" - the RHIS. We will tangentially discuss the "process", however, that is really dependent on your organization and how you consume the repositories.
 
+> **ASIDE:** There are many ways to get where you want to be. One of the goals of rhis-builder is to allow you to start anywhere. As of this writing, we are showing the bare metal + hypervisor bootstrap model. Really, it doesn't matter. You could manually deploy two systems on any cloud and get going, but we all know that there is more to it that just that. There are infrastructure and meta components to create in any cloud. Most clouds adhere to a Landing Zone model. The developers on rhis-builder also are working with the cloud providers to describe thes landing zone models for RHEL. An example is the [Azure RHEL Landing Zone Accelerator](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/app-platform/azure-red-hat-enterprise-linux/landing-zone-accelerator) on the Azure Cloud Framework site.   
+We are providing repositories to allow for the building of Landing Zones in each of the major clouds and then to bootstrap the initial nodes for the RHIS within that cloud. (If your cloud isn't represented, please open an issue under rhis-builder-provisioner). Today you will find rhis-builder-azurelz, rhis-builder-awslz and rhis-builder-googlelz repositories. In the coming months you well see these repositories flesh out and help you implement the cloud recommended landing zone framework ala RHIS.
+
+
 ***
 
 ## The environment in which this was built. 
