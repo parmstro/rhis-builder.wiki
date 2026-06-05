@@ -36,4 +36,4 @@ Figure2: Identifying the first compute resource components.
 
 ***
 
-**Next: [Overview](1.-rhis‐builder‐provisioner-Overview)**
+**Next: [Overview](https://github.com/parmstro/rhis-builder/wiki/1.-rhis%E2%80%90builder-Overview)**
